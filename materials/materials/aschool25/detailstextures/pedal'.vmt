@@ -1,0 +1,7 @@
+"vertexlitgeneric"
+{
+	"$basetexture" "aschool25/pedal'"
+"$bumpmap" "aschool25/pedal'bump"
+	"$envmap" "env_cubemap"
+"$envmaptint" "[.3 .3 .3]"
+}

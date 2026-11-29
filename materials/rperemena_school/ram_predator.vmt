@@ -1,0 +1,31 @@
+"Patch"
+{
+    "include" "materials/models/shadertest/predator.vmt"
+    "replace"
+    {
+        "$refractamount" "0.025"
+        "Proxies"
+        {
+            "TextureScroll"
+            {
+                "texturescrollvar" "$bumptransform"
+                "texturescrollrate" "0.035"
+                "texturescrollangle" "65"
+            }
+        }
+    }
+    "insert"
+    {
+        "$refractamount" "0.025"
+        "$bumptransform" "center .5 .5 scale 1 1 rotate 0 translate 0 0"
+        "Proxies"
+        {
+            "TextureScroll"
+            {
+                "texturescrollvar" "$bumptransform"
+                "texturescrollrate" "0.035"
+                "texturescrollangle" "65"
+            }
+        }
+    }
+}

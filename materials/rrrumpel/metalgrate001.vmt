@@ -1,0 +1,9 @@
+"lightmappedGeneric"
+{
+	"$baseTexture" "rrrumpel/metalgrate001"
+	"$surfaceprop" "metalgrate"
+	"$translucent" "1"
+	"$bumpmap" "rrrumpel/metalgrate001_n"
+
+"$nocull" "1"
+}
