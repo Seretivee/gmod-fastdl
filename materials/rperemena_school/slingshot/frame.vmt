@@ -1,0 +1,7 @@
+"VertexLitGeneric"
+{
+"$basetexture" "models/debug/debugwhite"
+"$color2" "[.10 .13 .12]"
+"$phong" "0"
+"$model" "1"
+}
